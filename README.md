@@ -48,6 +48,7 @@ Tools that assist with coding, debugging, and project management.
 | 🔧 GitHub Copilot | Auto-completes your code and speeds up development. | [Visit Site](https://github.com/features/copilot) |
 | 🧠 Bard         | Brainstorms ideas and writes creative content. | [Visit Site](https://bard.google.com) |
 | 🤖 Claude       | Offers advanced reasoning for tech projects. | [Visit Site](https://www.anthropic.com) |
+| 🎮 Seele AI | Generates game code and lets you test controls and level changes in the browser. | [Visit Site](https://www.seeles.ai/) |
 
 ---
 
